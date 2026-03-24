@@ -1,0 +1,28 @@
+# Block entire chat files folder (contains all conversations-###.json files)
+AllChatFiles/
+
+# Raw data files - never upload
+WhatsApp-Chat-with-Caro.txt
+whatsapp_chats.json
+embeddings.npy
+titles.json
+caro_chats.txt
+search_index_metadata.json
+tfidf_matrix.npz
+tfidf_vectorizer.pkl
+
+# Catch-all for any data outputs
+*.npy
+*.txt
+*_chats.json
+*.npz
+*.pkl
+!requirements.txt
+
+# Mac system files
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
